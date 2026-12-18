@@ -1,0 +1,3 @@
+Customer Name: Rahul
+Customer ID: 101
+Account Status: Active

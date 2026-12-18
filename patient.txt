@@ -1,0 +1,4 @@
+Patient Name: Rahul
+Patient ID: 101
+Department: Cardiology
+Transaction: Rs. 5000
